@@ -13,3 +13,4 @@ Each tool is its own public repo, MIT licensed, and opens in the browser with no
 | [تقرير حالة العميل](https://markkirollos.github.io/client-status-report/) | Client Status Report | [repo](https://github.com/markkirollos/client-status-report) | تحديث أسبوعي مرتب للعميل من نوتس سريعة، عربي وإنجليزي. |
 | [فاحص أسماء البراندات](https://markkirollos.github.io/brand-name-checker/) | Brand Name Checker | [repo](https://github.com/markkirollos/brand-name-checker) | ترانسليتريشن وهاندلات ولينكات فحص وتصدير CSV (مش لايف). |
 | [محوّل الكاروسيل](https://markkirollos.github.io/carousel-builder/) | Carousel Builder | [repo](https://github.com/markkirollos/carousel-builder) | نص طويل → خطة كاروسيل إنستجرام ١٠ سلايدات. |
+| [باني العروض والأسعار](https://markkirollos.github.io/proposal-quote-builder/) | Proposal & Quote Builder | [repo](https://github.com/markkirollos/proposal-quote-builder) | بنود الشغل → عرض سعر جاهز للطباعة. |
