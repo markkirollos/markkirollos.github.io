@@ -10,3 +10,6 @@ One page that lists every tool published on this account, with live links.
 | [CutKit](https://github.com/markkirollos/cutkit) | 28 Premiere Pro presets for punch-ins, pushes, emphasis hits, focus pulls and outros, with a browser preview and one-click installers | https://markkirollos.github.io/cutkit/ |
 
 Each tool is its own public repo, MIT licensed, and opens in the browser with nothing to install.
+| [تقرير حالة العميل](https://markkirollos.github.io/client-status-report/) | Client Status Report | [repo](https://github.com/markkirollos/client-status-report) | تحديث أسبوعي مرتب للعميل من نوتس سريعة، عربي وإنجليزي. |
+| [فاحص أسماء البراندات](https://markkirollos.github.io/brand-name-checker/) | Brand Name Checker | [repo](https://github.com/markkirollos/brand-name-checker) | ترانسليتريشن وهاندلات ولينكات فحص وتصدير CSV (مش لايف). |
+| [محوّل الكاروسيل](https://markkirollos.github.io/carousel-builder/) | Carousel Builder | [repo](https://github.com/markkirollos/carousel-builder) | نص طويل → خطة كاروسيل إنستجرام ١٠ سلايدات. |
