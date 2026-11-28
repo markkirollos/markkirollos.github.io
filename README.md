@@ -14,3 +14,5 @@ Each tool is its own public repo, MIT licensed, and opens in the browser with no
 | [فاحص أسماء البراندات](https://markkirollos.github.io/brand-name-checker/) | Brand Name Checker | [repo](https://github.com/markkirollos/brand-name-checker) | ترانسليتريشن وهاندلات ولينكات فحص وتصدير CSV (مش لايف). |
 | [محوّل الكاروسيل](https://markkirollos.github.io/carousel-builder/) | Carousel Builder | [repo](https://github.com/markkirollos/carousel-builder) | نص طويل → خطة كاروسيل إنستجرام ١٠ سلايدات. |
 | [باني العروض والأسعار](https://markkirollos.github.io/proposal-quote-builder/) | Proposal & Quote Builder | [repo](https://github.com/markkirollos/proposal-quote-builder) | بنود الشغل → عرض سعر جاهز للطباعة. |
+| [باني الريت كارد](https://markkirollos.github.io/rate-card-builder/) | Rate Card Builder | [repo](https://github.com/markkirollos/rate-card-builder) | خدمات وباقات وإضافات → ريت كارد للطباعة. |
+| [مولّد تقويم المحتوى](https://markkirollos.github.io/content-calendar/) | Content Calendar Generator | [repo](https://github.com/markkirollos/content-calendar) | خطة شهر بوستات كاملة + CSV. |
