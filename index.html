@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>أدوات مارك عادل · Mark Adel tools</title>
+<style>
+:root{--ink:#141821;--muted:#5b6472;--line:#e3e7ee;--bg:#f6f7fb;--card:#fff;--brand:#1f6feb;--good:#12805c;--good-soft:#e4f5ee}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Segoe UI","Tahoma","Noto Naskh Arabic","Geeza Pro",Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.65;font-size:16px}
+html[dir="ltr"] body{font-family:"Segoe UI","Helvetica Neue",Arial,sans-serif}
+.wrap{max-width:900px;margin:0 auto;padding:40px 20px 60px}
+header{display:flex;align-items:center;gap:14px;margin-bottom:8px}
+.logo{width:48px;height:48px;border-radius:13px;background:linear-gradient(135deg,#1f6feb,#7c3aed);display:flex;align-items:center;justify-content:center;color:#fff;font-weight:700}
+h1{font-size:26px;margin:0;letter-spacing:-.3px}
+.sub{color:var(--muted);font-size:15px;margin:0 0 26px}
+.grid{display:grid;gap:16px}
+.tool{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px 22px;box-shadow:0 1px 2px rgba(16,24,40,.05),0 8px 24px rgba(16,24,40,.05)}
+.tool h2{font-size:18px;margin:0 0 2px}
+.tool .en{color:var(--muted);font-size:13.5px;margin:0 0 10px}
+.tool p.desc{margin:0 0 14px;font-size:15px;color:#39424f}
+.badge{display:inline-block;font-size:12px;padding:2px 9px;border-radius:999px;background:var(--good-soft);color:var(--good);vertical-align:middle;margin-inline-start:8px}
+.links{display:flex;gap:10px;flex-wrap:wrap}
+a.btn{display:inline-block;text-decoration:none;border-radius:10px;padding:9px 15px;font-size:14px;font-weight:600;background:var(--brand);color:#fff}
+a.btn.ghost{background:#fff;color:var(--ink);border:1px solid var(--line);font-weight:500}
+a.btn:hover{filter:brightness(.96)}
+.note{background:#fff;border:1px dashed #c8d2e2;border-radius:14px;padding:16px 20px;color:var(--muted);font-size:14px;margin-top:18px}
+footer{margin-top:34px;color:var(--muted);font-size:13px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+footer a{color:var(--brand);text-decoration:none}
+.langs{display:flex;justify-content:flex-end;margin-bottom:6px}
+.langs button{font:inherit;font-size:13px;border:1px solid var(--line);background:#fff;border-radius:999px;padding:6px 13px;cursor:pointer}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="langs"><button id="langBtn" type="button">English</button></div>
+  <header>
+    <div class="logo">MA</div>
+    <div>
+      <h1 id="title">أدوات مارك عادل</h1>
+      <p class="sub" id="sub">أدوات صغيرة بتعمل حاجة واحدة كويسة. مجانية، مفتوحة المصدر، وبتشتغل في المتصفح من غير تثبيت.</p>
+    </div>
+  </header>
+
+  <div class="grid" id="grid">
+    <div class="tool">
+      <h2><span id="t1ar">مراجع أداء السوشيال ميديا</span><span class="badge" id="live1">شغّال</span></h2>
+      <p class="en">Social Performance Reviewer</p>
+      <p class="desc" id="d1">بتاخد ملف منشورات من فيسبوك أو إنستجرام أو تيك توك، وتطلعلك تقرير: معدل التفاعل لكل منشور، أحسن أيام وأوقات النشر، ميكس المحتوى، أقوى وأضعف المنشورات، وتوصيات.</p>
+      <div class="links">
+        <a class="btn" href="https://markkirollos.github.io/social-performance-reviewer/" id="open1">افتح الأداة</a>
+        <a class="btn ghost" href="https://github.com/markkirollos/social-performance-reviewer">GitHub</a>
+        <a class="btn ghost" href="https://markkirollos.github.io/social-performance-reviewer/demo-report.html" id="demo1">تقرير تجريبي</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="note" id="note">كل أداة ليها ريبو لوحدها على GitHub برخصة MIT. الأدوات اللي جاية بتتراجع الأول، وبعدين بتظهر هنا.</div>
+
+  <footer>
+    <span>© 2026 Mark Adel</span>
+    <span><a href="https://github.com/markkirollos">github.com/markkirollos</a></span>
+  </footer>
+</div>
+<script>
+const T = {
+  ar: {
+    title: "أدوات مارك عادل",
+    sub: "أدوات صغيرة بتعمل حاجة واحدة كويسة. مجانية، مفتوحة المصدر، وبتشتغل في المتصفح من غير تثبيت.",
+    live: "شغّال", open: "افتح الأداة", demo: "تقرير تجريبي",
+    note: "كل أداة ليها ريبو لوحدها على GitHub برخصة MIT. الأدوات اللي جاية بتتراجع الأول، وبعدين بتظهر هنا.",
+    btn: "English",
+    t1: "مراجع أداء السوشيال ميديا",
+    d1: "بتاخد ملف منشورات من فيسبوك أو إنستجرام أو تيك توك، وتطلعلك تقرير: معدل التفاعل لكل منشور، أحسن أيام وأوقات النشر، ميكس المحتوى، أقوى وأضعف المنشورات، وتوصيات."
+  },
+  en: {
+    title: "Mark Adel's tools",
+    sub: "Small tools that do one thing well. Free, open source, and they run in the browser with nothing to install.",
+    live: "live", open: "Open the tool", demo: "Demo report",
+    note: "Each tool has its own GitHub repo under the MIT license. New tools are reviewed first, then listed here.",
+    btn: "العربية",
+    t1: "Social Performance Reviewer",
+    d1: "Takes a Facebook, Instagram or TikTok post export and turns it into a report: engagement rate per post, best posting days and times, content mix, top and bottom posts, and recommendations."
+  }
+};
+let lang = "ar";
+function apply() {
+  const d = T[lang];
+  document.documentElement.lang = lang;
+  document.documentElement.dir = lang === "ar" ? "rtl" : "ltr";
+  document.getElementById("title").textContent = d.title;
+  document.getElementById("sub").textContent = d.sub;
+  document.getElementById("t1ar").textContent = d.t1;
+  document.getElementById("d1").textContent = d.d1;
+  document.getElementById("live1").textContent = d.live;
+  document.getElementById("open1").textContent = d.open;
+  document.getElementById("demo1").textContent = d.demo;
+  document.getElementById("note").textContent = d.note;
+  document.getElementById("langBtn").textContent = d.btn;
+  document.title = d.title;
+}
+document.getElementById("langBtn").addEventListener("click", () => { lang = lang === "ar" ? "en" : "ar"; apply(); });
+apply();
+</script>
+</body>
+</html>
