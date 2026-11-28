@@ -53,6 +53,15 @@ footer a{color:var(--brand);text-decoration:none}
         <a class="btn ghost" href="https://markkirollos.github.io/social-performance-reviewer/demo-report.html" id="demo1">تقرير تجريبي</a>
       </div>
     </div>
+    <div class="tool">
+      <h2><span id="t2">كت كيت — بريسيتات بريمير</span><span class="badge" id="live2">شغّال</span></h2>
+      <p class="en">CutKit</p>
+      <p class="desc" id="d2">٢٨ بريسيت لبريمير بيعملوا الحركات المتكررة: بنتش إن، بوش، هايلايت، فوكس بول، وأوتارو نضيف — من غير أي بلجنات. فيه معاينة بتتحرك في المتصفح وسكربت تثبيت بضغطة.</p>
+      <div class="links">
+        <a class="btn" href="https://markkirollos.github.io/cutkit/" id="open2">افتح الأداة</a>
+        <a class="btn ghost" href="https://github.com/markkirollos/cutkit">GitHub</a>
+      </div>
+    </div>
   </div>
 
   <div class="note" id="note">كل أداة ليها ريبو لوحدها على GitHub برخصة MIT. الأدوات اللي جاية بتتراجع الأول، وبعدين بتظهر هنا.</div>
@@ -71,6 +80,8 @@ const T = {
     note: "كل أداة ليها ريبو لوحدها على GitHub برخصة MIT. الأدوات اللي جاية بتتراجع الأول، وبعدين بتظهر هنا.",
     btn: "English",
     t1: "مراجع أداء السوشيال ميديا",
+    t2: "كت كيت — بريسيتات بريمير",
+    d2: "٢٨ بريسيت لبريمير بيعملوا الحركات المتكررة: بنتش إن، بوش، هايلايت، فوكس بول، وأوتارو نضيف — من غير أي بلجنات. فيه معاينة بتتحرك في المتصفح وسكربت تثبيت بضغطة.",
     d1: "بتاخد ملف منشورات من فيسبوك أو إنستجرام أو تيك توك، وتطلعلك تقرير: معدل التفاعل لكل منشور، أحسن أيام وأوقات النشر، ميكس المحتوى، أقوى وأضعف المنشورات، وتوصيات."
   },
   en: {
@@ -80,6 +91,8 @@ const T = {
     note: "Each tool has its own GitHub repo under the MIT license. New tools are reviewed first, then listed here.",
     btn: "العربية",
     t1: "Social Performance Reviewer",
+    t2: "CutKit - Premiere presets",
+    d2: "28 Premiere Pro presets for the repeated moves: punch-ins, pushes, emphasis hits, focus pulls and clean outros, with no plugins. Browser preview plus a one-click installer.",
     d1: "Takes a Facebook, Instagram or TikTok post export and turns it into a report: engagement rate per post, best posting days and times, content mix, top and bottom posts, and recommendations."
   }
 };
@@ -92,8 +105,12 @@ function apply() {
   document.getElementById("sub").textContent = d.sub;
   document.getElementById("t1ar").textContent = d.t1;
   document.getElementById("d1").textContent = d.d1;
+  document.getElementById("t2").textContent = d.t2;
+  document.getElementById("d2").textContent = d.d2;
+  document.getElementById("live2").textContent = d.live;
   document.getElementById("live1").textContent = d.live;
   document.getElementById("open1").textContent = d.open;
+  document.getElementById("open2").textContent = d.open;
   document.getElementById("demo1").textContent = d.demo;
   document.getElementById("note").textContent = d.note;
   document.getElementById("langBtn").textContent = d.btn;
